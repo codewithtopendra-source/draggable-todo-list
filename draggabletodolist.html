@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DraggableTodoList</title>
+    <link rel="stylesheet" href="draggabletodolist.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+</head>
+<body>
+    <div class="main">
+        <nav>
+            <div class="left">
+                <h3>Kanban</h3>
+            </div>
+            <div class="right">
+                <button id="toggle-modal">Add New Task</button>
+            </div>
+        </nav>
+        <div class="board">
+            <div id="todo" class="task-column">
+                <div class="heading">
+                    <div class="left">
+                        <h3>To Do</h3>
+                    </div>
+                    <div class="right">
+                        <h3>Count</h3>
+                    </div>
+                </div>
+            </div>
+            <div id="progress" class="task-column ">
+                <div class="heading">
+                    <div class="left">
+                        <h3>In Progress</h3>
+                    </div>
+                    <div class="right">
+                        <h3>Count</h3>
+                    </div>
+                </div>
+            </div>
+            <div id="done" class="task-column">
+                <div class="heading">
+                    <div class="left">
+                        <h3>Done</h3>
+                    </div>
+                    <div class="right">
+                        <h3>Count</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal add-new-task">
+        <div class="bg"></div>
+        <div class="center">
+            <input id="task-title-input" type="text" placeholder="Task Title">
+            <textarea id="task-desc-input" placeholder="Task Description"></textarea>
+            <button id="add-new-task" class="add-task-btn">Add Task</button>
+        </div>
+        <i class="ri-close-line close-modal-btn"></i>
+    </div>
+  
+    <script src="draggabletodolist.js"></script>
+</body>
+</html>
